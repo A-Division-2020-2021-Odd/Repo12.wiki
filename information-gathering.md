@@ -18,9 +18,13 @@ proximity sensors, start/stop button and emergency stop button.
 
 # IMPORTANCE OF BISCUIT SANDWICH MAKING MACHINE:
 1. Reduces man power.
+
 2. Production rate of biscuit sandwich will become high in less time.
+
 3.It will be more hygienic.
+
 4.Distribution of equal cream on the biscuits.
+
 5.Less wastage of ingredients compared to human.
 
 ## SOURCE OF INFORMATION:
