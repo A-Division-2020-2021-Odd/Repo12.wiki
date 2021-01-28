@@ -14,4 +14,8 @@ proximity sensors, start/stop button and emergency stop button.
 >.The project deals with sandwich of two biscuit layer which can be used in food industry.
    this project is quiet useful when implemented in food industry.
 
-IMPORTANCE OF SANDWICH MAKING MACHINE:
+IMPORTANCE OF BISCUIT SANDWICH MAKING MACHINE:
+>. Reduces man power.
+>. Production rate of biscuit sandwich will become high in less time.
+>.
+>.
