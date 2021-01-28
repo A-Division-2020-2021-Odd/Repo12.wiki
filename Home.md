@@ -4,7 +4,7 @@ Team information
 |-------|----|---|
 |103|Rahul shettar|01fe20bme019|
 |136|Varun gulaganji|01fe20bcv019|
-|155|Prithvi|01fe20bcv053|
+|155|Prithvi Patil|01fe20bcv053|
 |58|Madan| 01fe20bcv119|
 
 Problem Definition_
