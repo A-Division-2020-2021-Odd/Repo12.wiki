@@ -9,3 +9,6 @@
 |6|Do you want to select the shape of biscuit|yes|o|----|-----|
 |7|Do you want the packed biscuit sandwich in one by one or bulk|bulk|---|----|o|
 |8|do you want digital screen choosing shape for biscuit|yes|---|---|o|
+
+1.2 objectives of project
+|sl.no|
