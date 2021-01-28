@@ -11,6 +11,7 @@ a set of vibratory conveyors. The vibratory conveyers ensure a "pressureless"
 feed to the sandwich machine. This avoids breakage of biscuits.
 2.The DOUBLE LAYER BISCUIT SANDWICH MAKING MACHINE consists of motor, power supply unit, 
 proximity sensors, start/stop button and emergency stop button.
+ 
 3.The project deals with sandwich of two biscuit layer which can be used in food industry.
    this project is quiet useful when implemented in food industry.
 
