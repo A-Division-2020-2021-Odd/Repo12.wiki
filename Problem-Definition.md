@@ -1,4 +1,4 @@
-1.1 Question and answers with respect to a customers
+3.1 Question and answers with respect to a customers
 |sI.no|Question|Answer|objectives|constraints|Funtion|
 |-----|--------|------|----------|-----------|-------|
 |1|What is the amount of biscuit sandwich you want in 1 min |20 biscuit sandwich|----|o|---|
@@ -10,5 +10,13 @@
 |7|Do you want the packed biscuit sandwich in one by one or bulk|bulk|---|----|o|
 |8|do you want digital screen choosing shape for biscuit|yes|---|---|o|
 
-1.2 objectives of project
-|sl.no|
+3.2 basic survey and requierement
+|sl.no|observation from survey|requirements|
+|-----|-----------------------|------------|
+|1|weight of machine|it should not exceed2 kg|
+|2|no of biscuit sandwich/min|it should be 20 biscuit sandwich/min|
+|3|cost|machine should be under the budget i.e.,RS4000|
+|4|materiel to be use| materiel should be non-toxic and hygienic|
+
+
+
