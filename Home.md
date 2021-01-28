@@ -1,5 +1,5 @@
 
-Team information
+# Team information
 |Roll No|Name|USN|
 |-------|----|---|
 |103|Rahul shettar|01fe20bme019|
@@ -7,16 +7,16 @@ Team information
 |155|Prithvi Patil|01fe20bcv053|
 |58|Madan| 01fe20bcv119|
 
-Problem Definition_
-Need statement 
+# Problem Definition_
+# Need statement 
 Automatic biscuit sandwich making machine.
 
-1.1 Question and answers with respect to a worker.
+# 1.1 Question and answers with respect to a worker.
 
 |Sl.no|Questions|Answer|objectives|constraints|function|
 |-----|---------|------|----------|-----------|--------|
 |1|How much cost of the machine should be?|4000 should be the cost of the machine|...|o|.....|
-|2|How much size of biscuit sandwich machine you want?|1.5feet |...|o|....|
+|2|How much size of biscuit sandwich machine you want?|dimension:-1.5x1.5x1.5 feet |...|o|....|
 |3|How many creaming layer do you want ?|Atleast 2 |....|o|....|
 |4|How many volts of electricity do you have?|50volts of electricity|....|o|...|
 |5|How many biscuit sandwich machines  do you want ?|2|...|o|...|
@@ -24,23 +24,30 @@ Automatic biscuit sandwich making machine.
 |7|How much size of biscuit sandwiches do you refer?|atleast medium size|....|o|...|
 |8|Do you want double header biscuit sandwich or more than it in a machine?|we prefer double header biscuit sandwich|o|...|...|
 |9|what  are the other uses do you want from the machine?|nothing else|...|...|o|
-|10|How much should be the weight of machine?|30kg|...|o|....|
+|10|How much should be the weight of machine?|15kg|...|o|....|
 
-1.2 Objectives of project:-
+# 1.2 Basic survey and requirements: 
+|sl.no|observation from survey|requirements|
+|-----|-----------------------|------------|
+|1|Weight of the machine|it should not exceed 15kg|
+|2|Number of biscuit sandwich per day|it should be 100|
+|3|cost|machine should be under the budget i.e,Rs4000|
+
+# 1.3 Objectives of project:-
 |sl.no|List of the objectives|user group|write(common,unique,contradictory)|
 |-----|----------------------|----------|----------------------------------|
 |1|size of the machine should be light weight|baker|unique|
 |2|size of biscuit sandwich making machine|baker|unique|
 
-1.3 Constraints of project:-
-|sl.no|List ofconstraints|user group|write(common,unique,contradictory)|
+# 1.4 Constraints of project:-
+|sl.no|List of constraints|user group|write(common,unique,contradictory)|
 |-----|------------------|----------|----------------------------------|
 |1|cost of the machine (4k)|baker|contradictory|
 |2|biscuit sandwich required for per day(100)|baker|common|
 |3|2 creaming layer |baker|common|
 |4|volts of electricity(50v)|baker|common|
 
-1.4 Functions of the project 
+# 1.5 Functions of the project 
 |sl.no|List of the functions|user group|write(common,unique,contradictory)|
 |-----|---------------------|----------|----------------------------------|
 |1|Double  header biscuit sandwich|baker|unique|
