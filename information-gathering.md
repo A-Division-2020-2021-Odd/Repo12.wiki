@@ -15,7 +15,15 @@ proximity sensors, start/stop button and emergency stop button.
    this project is quiet useful when implemented in food industry.
 
 # IMPORTANCE OF BISCUIT SANDWICH MAKING MACHINE:
->. Reduces man power.
->. Production rate of biscuit sandwich will become high in less time.
->.
->.
+> Reduces man power.
+> Production rate of biscuit sandwich will become high in less time.
+> It will be more hygienic.
+> Distribution of equal cream on the biscuits.
+> Less wastage of ingredients compared to human.
+
+SOURCE OF INFORMATION:
+The Information Regarding The Source Is Collected By The following Source:
+1)Internet.
+2)Subject expert.
+3)Journals.
+
