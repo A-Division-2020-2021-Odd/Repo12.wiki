@@ -5,21 +5,21 @@ unique dish "Biscuit Sandwich". In order to expand the business across
 the town with uniformity in quality across all the outlets and provide source to food lover.
 
 # ## INTRODUCTION:
->.Biscuit  should automatically sandwiched with cream ,jam
+1.Biscuit  should automatically sandwiched with cream ,jam
 or ingredients. The biscuits are normally fed manually from the packing table to 
 a set of vibratory conveyors. The vibratory conveyers ensure a "pressureless"
 feed to the sandwich machine. This avoids breakage of biscuits.
->.The DOUBLE LAYER BISCUIT SANDWICH MAKING MACHINE consists of motor, power supply unit, 
+2.The DOUBLE LAYER BISCUIT SANDWICH MAKING MACHINE consists of motor, power supply unit, 
 proximity sensors, start/stop button and emergency stop button.
->.The project deals with sandwich of two biscuit layer which can be used in food industry.
+3.The project deals with sandwich of two biscuit layer which can be used in food industry.
    this project is quiet useful when implemented in food industry.
 
 # IMPORTANCE OF BISCUIT SANDWICH MAKING MACHINE:
-> Reduces man power.
-> Production rate of biscuit sandwich will become high in less time.
-> It will be more hygienic.
-> Distribution of equal cream on the biscuits.
-> Less wastage of ingredients compared to human.
+1. Reduces man power.
+2. Production rate of biscuit sandwich will become high in less time.
+3.It will be more hygienic.
+4.Distribution of equal cream on the biscuits.
+5.Less wastage of ingredients compared to human.
 
 ## SOURCE OF INFORMATION:
 The Information Regarding The Source Is Collected By The following Source:
