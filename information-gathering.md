@@ -21,7 +21,7 @@ proximity sensors, start/stop button and emergency stop button.
 > Distribution of equal cream on the biscuits.
 > Less wastage of ingredients compared to human.
 
-SOURCE OF INFORMATION:
+## SOURCE OF INFORMATION:
 The Information Regarding The Source Is Collected By The following Source:
 1)Internet.
 2)Subject expert.
