@@ -9,6 +9,7 @@ the town with uniformity in quality across all the outlets and provide source to
 or ingredients. The biscuits are normally fed manually from the packing table to 
 a set of vibratory conveyors. The vibratory conveyers ensure a "pressureless"
 feed to the sandwich machine. This avoids breakage of biscuits.
+
 2.The DOUBLE LAYER BISCUIT SANDWICH MAKING MACHINE consists of motor, power supply unit, 
 proximity sensors, start/stop button and emergency stop button.
  
