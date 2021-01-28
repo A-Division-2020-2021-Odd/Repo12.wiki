@@ -14,9 +14,9 @@
 |sl.no|observation from survey|requirements|
 |-----|-----------------------|------------|
 |1|weight of machine|it should not exceed2 kg|
-|2|no of biscuit sandwich/min|it should be 20 biscuit sandwich/min|
+|2|no of biscuit sandwich/min|it should be 5 biscuit sandwich/min|
 |3|cost|machine should be under the budget i.e.,RS4000|
-|4|materiel to be use| materiel should be non-toxic and hygienic|
+|4|material to be use| materiail should be non-toxic and hygienic|
 
 
 
