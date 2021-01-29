@@ -6,6 +6,6 @@
 |4|sensors|detecting biscuit| 
 |5|D C Motor|to run conveyor| |
 |6|led light|notification| ![](![ardunio](https://user-images.githubusercontent.com/76861653/106235924-c8f6ea80-6221-11eb-84bf-404680aed120.jpg))|
-|7|plastic bottle|stacking of biscuit| |
+|7|plastic bottle|stacking of biscuit| ![](![ardunio](https://user-images.githubusercontent.com/76861653/106235924-c8f6ea80-6221-11eb-84bf-404680aed120.jpg))|
 |8|cotton |for soft pressing| |
 
