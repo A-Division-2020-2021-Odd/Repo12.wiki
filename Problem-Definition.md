@@ -16,7 +16,7 @@
 |1|weight of machine|it should not exceed 2 kg|
 |2|no of biscuit sandwich/min|it should be 5 biscuit sandwich/min|
 |3|cost|machine should be under the budget i.e.,RS4000|
-|4|material to be used |material should be non-toxic and hygi
+|4|material to be used |material should be non-toxic and hygienic
 
 
 
