@@ -27,7 +27,7 @@
 |sl.no|list of constraints|user group|write (common,contradiction,unique)|
 |-----|-------------------|----------|-----------------------------------|
 |1|6 biscuit sandwich per/mint|custmers|unique|
-|2|bulk packed biscuit sandwich to be collected|custmers,common,unique|
+|2|bulk packed biscuit sandwich to be collected|custmers|common|
 |3|2-3 layered of biscuit sandwich |custmers|common|
 
 3.5 function of project
