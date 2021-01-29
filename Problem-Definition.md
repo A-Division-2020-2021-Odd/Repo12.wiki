@@ -27,10 +27,14 @@
 |sl.no|list of constraints|user group|write (common,contradiction,unique)|
 |-----|-------------------|----------|-----------------------------------|
 |1|6 biscuit sandwich per/mint|custmers|unique|
-|2|bulk packed biscuit sandwich to be collected|custmers|common|
+|2|bulk packed biscuit sandwich to be collected|custmers,common,unique|
 |3|2-3 layered of biscuit sandwich |custmers|common|
 
-
-
+3.5 function of project
+|sl.no|list of function|user group|write (common,contradiction,unique|
+|-----|----------------|----------|-----------------------------|
+|1|token is reqiued for machine|custmers|contradiction
+|2|stuffing|custmers|common|
+|3|packing for paid biscuit sandwich|custmers|common|
 
 
