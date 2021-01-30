@@ -1,5 +1,5 @@
 
-# Team information
+# 1 Team information
 |Roll No|Name|USN|
 |-------|----|---|
 |103|Rahul shettar|01fe20bme019|
@@ -7,11 +7,12 @@
 |155|Prithvi Patil|01fe20bcv053|
 |58|Madan| 01fe20bcv119|
 
-# Problem Definition_
+# 3 Problem Definition_
+
 # Need statement 
 Automatic biscuit sandwich making machine.
 
-# 1.1 Question and answers with respect to a worker.
+# 3.1 Question and answers with respect to a worker.
 
 |Sl.no|Questions|Answer|objectives|constraints|function|
 |-----|---------|------|----------|-----------|--------|
@@ -26,20 +27,20 @@ Automatic biscuit sandwich making machine.
 |9|what  are the other uses do you want from the machine?|nothing else|...|...|o|
 |10|How much should be the weight of machine?|15kg|...|o|....|
 
-# 1.2 Basic survey and requirements: 
+# 3.2 Basic survey and requirements: 
 |sl.no|observation from survey|requirements|
 |-----|-----------------------|------------|
 |1|Weight of the machine|it should not exceed 15kg|
 |2|Number of biscuit sandwich per day|it should be 100|
 |3|cost|machine should be under the budget i.e,Rs4000|
 
-# 1.3 Objectives of project:-
+# 3.3 Objectives of project:-
 |sl.no|List of the objectives|user group|write(common,unique,contradictory)|
 |-----|----------------------|----------|----------------------------------|
 |1|size of the machine should be light weight|baker|unique|
 |2|size of biscuit sandwich making machine|baker|unique|
 
-# 1.4 Constraints of project:-
+# 3.4 Constraints of project:-
 |sl.no|List of constraints|user group|write(common,unique,contradictory)|
 |-----|------------------|----------|----------------------------------|
 |1|cost of the machine (4k)|baker|contradictory|
@@ -47,8 +48,10 @@ Automatic biscuit sandwich making machine.
 |3|2 creaming layer |baker|common|
 |4|volts of electricity(50v)|baker|common|
 
-# 1.5 Functions of the project 
+# 3.5 Functions of the project 
 |sl.no|List of the functions|user group|write(common,unique,contradictory)|
 |-----|---------------------|----------|----------------------------------|
 |1|Double  header biscuit sandwich|baker|unique|
 
+# 3.6 Problem definition 
+Design a automatic biscuit sandwich machine which is portable,user friendly.The machine should be hygienic,should stamp the biscuit sandwich  manufacturing and expiry date without harming the inner contents.The maximum dimension of the machine should not exceed 1.5x1.5x1.5 feet.The budget of the machine should not exceed 4000Rs.The machine should stamp the biscuit sandwich for per day is 100.The machine should sense the biscuit when cream layer is added to it.At the stamping place,the biscuit sandwich should be held properly for stamping. 
