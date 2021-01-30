@@ -1,2 +1,1 @@
-|file:///C:/Users/Omen/Pictures/Screenshots/Screenshot%20(7).png|
-|---------------------------------------------------------------|
+![Screenshot (7)](https://user-images.githubusercontent.com/76861653/106348798-fa89b780-62ee-11eb-9b0d-eb9b6814db3e.png)
