@@ -1,12 +1,4 @@
 
-# 1 Team information
-|Roll No|Name|USN|
-|-------|----|---|
-|103|Rahul shettar|01fe20bme019|
-|136|Varun gulaganji|01fe20bcv019|
-|155|Prithvi Patil|01fe20bcv053|
-|58|Madan| 01fe20bcv119|
-
 # 3 Problem Definition_
 
 # Need statement 
