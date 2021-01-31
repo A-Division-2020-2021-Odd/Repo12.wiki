@@ -1,7 +1,9 @@
 |S NO | Function|
 |-----|---------|
-|1|Droping Of Primary Biscuit |
-|2|Biscuit placed on conveyor belt| 
-|3|cream layer is added|
-|4|place biscuit|
-|5|press biscuit|
+|1|Holding Of Primary Biscuit |
+|2|Dropping of primary biscuit| 
+|3|biscuit placed on conveyor belt|
+|4|move biscuit|
+|5|cream layer is added|
+|6|placing of secondary biscuit|
+|7|stamping of biscuit sandwich|
