@@ -1,6 +1,6 @@
-|S no|functions|option1|option2|option3|option4|
-|----|---------|-------|-------|-------|-------|
-|1|transport of biscuits|Conveyor|slide|track|robortic arms|
-|2|Notification|Led lights|Buzzer|
-|3|Sandwiching of biscuit|soft pressing with cotton bag|hydrolic pressing|
-|4|control set up|buttons|touch pad|QR code scan and access throug mobile app|  
+|S no|functions|     option1|       option2|    option3|       option4|
+|----|---------|------------|--------------|------------|--------------|
+|1|transport of biscuits|![](https://5.imimg.com/data5/FU/SB/PV/SELLER-55304290/conveyor-belt-system-500x500.jpg)Conveyor|slide ![](https://image.made-in-china.com/202f0j00WMufLweBCGoI/China-Factory-Good-Sales-Wheel-Industrial-Customized-Aluminium-Mini-Vibratory-Roller-Sliding-Track.jpg)|![](https://media.istockphoto.com/photos/biscuit-and-waffle-production-factory-line-picture-id842906574?k=6&m=842906574&s=170667a&w=0&h=LQVrU3ISK-Vq1CqxPuua3Ff6Ib129lVU_j0blZFYD3g=) track|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2xRnulPQyo-wnkIlrzC7KRPzD14r-USw6Vg&usqp=CAU)robortic arms|
+|2|Notification|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj830BLD5zb1YNsy5fzHau8ju7Lhwnx7rJeQ&usqp=CAU)Led lights|Buzzer![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtNeGJY5mB9CV6Z0NQ-ThDcMqRRYdYpTGiIg&usqp=CAU)|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0Ht6BbYgcFw0HrSG8r29kNJCANHxzno2e6A&usqp=CAU)speaker
+|3|Sandwiching of biscuit|soft pressing ![](https://lh3.googleusercontent.com/proxy/5i2bA-STLNz1y4riXFLufoBPYWwtClGtgOo30LdwR4OeN4n38owPRWApF5mO8qM1rFPiS5pBKqoDmphYJXJRVSOz9P0gGU3EGWekxezBCh5wKACrXVKbInY)|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpg5kS6OoCESTjag7ck6bYIwRt3sVdhJY21Q&usqp=CAU)hydrolic pressing|
+|4|control set up|buttons![](https://i5.walmartimages.com/asr/7bb67976-528c-48fa-96ee-fcb7fcb763ef_1.f5713cded6bde31f54d7c88cd4a50d82.jpeg)|![](https://www.computerhope.com/jargon/t/touch-screen.jpg) touch screen
