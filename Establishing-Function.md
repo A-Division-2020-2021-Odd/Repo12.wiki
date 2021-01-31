@@ -7,3 +7,4 @@
 |5|cream layer is added|
 |6|placing of secondary biscuit|
 |7|stamping of biscuit sandwich|
+|8|
