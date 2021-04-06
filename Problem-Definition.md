@@ -1,7 +1,7 @@
 3.1 Question and answers with respect to a customers
 |sI.no|Question|Answer|objectives|constraints|Funtion|
 |-----|--------|------|----------|-----------|-------|
-|1|What is the amount of biscuit sandwich you want in 1 min |66 bis biscuit sandwich|----|o|---|
+|1|What is the amount of biscuit sandwich you want in 1 min |5 biscuit sandwich|----|o|---|
 |2|Will you put the currency directy to machine or a  |token|----|----|o|
 |3|How many layers of sandwich do u want |2-3 layers |----|o|----|
 |4|Do  you want to madify your stuffing |yes|o|----|----|
